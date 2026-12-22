@@ -279,8 +279,3 @@ Both move away from zero and level off. On CIFAR-10 they settle higher, especial
 - **Modest:** the margin over the next best is 0.13 points (MNIST) and 0.16 points (CIFAR-10), from single runs.
 - **Mixed:** ReLU had the lowest CIFAR-10 validation loss. Tangma was among the slower two on MNIST.
 - **Next:** several seeds, per-layer or per-channel α and γ, deeper networks.
-
-## Reproducing
-
-- **MNIST:** download `mnist_train.csv.zip` from Kaggle, then run `mnist_cnn.ipynb`. The 80/20 split is not seeded.
-- **CIFAR-10:** the committed notebook **does not run as is**. It uses `nn.module` for `nn.Module`, and defines `CIFAR_CNN` but calls `CNNModel`.
